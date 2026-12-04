@@ -1,0 +1,10 @@
+Item,Detail
+Tahun,2025
+Provinsi,"Jawa Timur, Bali, NTB, NTT"
+Sumber,"BPS, publikasi Ekspor Indonesia Menurut Provinsi Asal Barang 2025"
+Dasar provinsi,"Provinsi asal barang, yaitu provinsi tempat barang ekspor berasal, bukan provinsi pelabuhan tempat barang dimuat."
+Klaster,"10 klaster produk, dibentuk dengan menggabungkan bab HS. Pengelompokan berdasarkan jenis produk, bukan sektor perusahaan pengekspor."
+Kode HS induk dan turunan,"Jika satu bab punya kode pendek dan panjang, hanya kode paling rinci yang dipakai agar tidak dihitung dua kali."
+Perhitungan porsi,Porsi klaster dan produk dihitung dari total produk. Porsi negara dihitung dari total negara. Lihat tabel rekonsiliasi.
+Bab HS tanpa klaster,Bab HS yang tidak masuk klaster mana pun dimasukkan ke klaster ke-10.
+Estimasi Tab 2,"Angka klaster per negara adalah estimasi (alokasi proporsional), karena data sumber tidak memuat rincian produk per negara tujuan."
